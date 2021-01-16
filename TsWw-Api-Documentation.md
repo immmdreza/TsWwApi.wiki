@@ -7,7 +7,7 @@ Can be used to get top groups on TsWw Ordered by their point.
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
 | offset | Integer | No | Default to 0 |
-| limit | Integer | No | Default to 0 |
+| limit | Integer | No | Default to 10 |
 ### Result
 `GroupInfo`
 
@@ -24,7 +24,7 @@ Get users list in the connected group ordered by point.
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
 | offset | Integer | No | Default to 0 |
-| limit | Integer | No | Default to 0 |
+| limit | Integer | No | Default to 10 |
 ### Result
 Array of `UserInfo`
  
@@ -59,7 +59,7 @@ Get a list of users who have personal points in connected group ordered by point
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
 | offset | Integer | No | Default to 0 |
-| limit | Integer | No | Default to 0 |
+| limit | Integer | No | Default to 10 |
 ### Result
 Array of `UserInfo`
 
