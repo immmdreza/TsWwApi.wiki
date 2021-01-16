@@ -73,4 +73,5 @@ Get saved name of users.
 ### Result
 Dictionary of `Integer`, `String`
 
+You can use [PyTasky](https://github.com/immmdreza/PyTasky) a package for TsWw Api in python 
 Read more about basic methods [Here](https://taskyonline.com/docs.html)
